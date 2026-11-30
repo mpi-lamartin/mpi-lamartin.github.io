@@ -4,10 +4,24 @@
         <title>MPI/MPI* La Martinière Monplaisir Blog</title>
         <link>https://mpi-lamartin.github.io/</link>
         <description>MPI/MPI* La Martinière Monplaisir Blog</description>
-        <lastBuildDate>Tue, 24 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
+        <item>
+            <title><![CDATA[Exercices à rédiger]]></title>
+            <link>https://mpi-lamartin.github.io/2026/11/30/exercices_corriges</link>
+            <guid>https://mpi-lamartin.github.io/2026/11/30/exercices_corriges</guid>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Les corrigés des exercices]]></description>
+            <content:encoded><![CDATA[<p>Les corrigés des exercices
+<a href="http://einexau.cluster028.hosting.ovh.net/site/math/560.8.pdf" target="_blank" rel="noopener noreferrer" class="">560.8</a>
+<a href="http://einexau.cluster028.hosting.ovh.net/site/math/561.3.pdf" target="_blank" rel="noopener noreferrer" class="">561.3</a>
+<a href="http://einexau.cluster028.hosting.ovh.net/site/math/820.17.pdf" target="_blank" rel="noopener noreferrer" class="">820.17</a>
+<a href="http://einexau.cluster028.hosting.ovh.net/site/math/820.18.pdf" target="_blank" rel="noopener noreferrer" class="">820.18</a>
+sont disponibles.</p>]]></content:encoded>
+            <category>Math</category>
+        </item>
         <item>
             <title><![CDATA[La banque ccINP]]></title>
             <link>https://mpi-lamartin.github.io/2026/11/24/maj_ccinp</link>
@@ -230,16 +244,6 @@ sont disponibles.</p>]]></content:encoded>
 <a href="http://einexau.cluster028.hosting.ovh.net/site/math/220.23.pdf" target="_blank" rel="noopener noreferrer" class="">220.23</a>
 est proposé.</p>]]></content:encoded>
             <category>Math</category>
-        </item>
-        <item>
-            <title><![CDATA[Colloscope]]></title>
-            <link>https://mpi-lamartin.github.io/2026/09/18/_colloscope</link>
-            <guid>https://mpi-lamartin.github.io/2026/09/18/_colloscope</guid>
-            <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Le]]></description>
-            <content:encoded><![CDATA[<p>Le
-<a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQN9LDIMim_b7Mijx3saOkXpd02b4unBMnLUMxMFAeACGDrERnu3hKl0KxNh-nomS_1bHGSCWxsYK6U/pubhtml" target="_blank" rel="noopener noreferrer" class="">colloscope et rotations</a> a été légèrement modifié après les vacances de février, pour corriger un conflit entre les TD de physique des MPI et les cours d'informatique du jeudi après-midi.</p>]]></content:encoded>
-            <category>Organisation</category>
         </item>
     </channel>
 </rss>

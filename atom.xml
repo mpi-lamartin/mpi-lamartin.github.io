@@ -2,11 +2,28 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mpi-lamartin.github.io/</id>
     <title>MPI/MPI* La Martinière Monplaisir Blog</title>
-    <updated>2026-11-24T00:00:00.000Z</updated>
+    <updated>2026-11-30T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://mpi-lamartin.github.io/"/>
     <subtitle>MPI/MPI* La Martinière Monplaisir Blog</subtitle>
     <icon>https://mpi-lamartin.github.io/img/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Exercices à rédiger]]></title>
+        <id>https://mpi-lamartin.github.io/2026/11/30/exercices_corriges</id>
+        <link href="https://mpi-lamartin.github.io/2026/11/30/exercices_corriges"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Les corrigés des exercices]]></summary>
+        <content type="html"><![CDATA[<p>Les corrigés des exercices
+<a href="http://einexau.cluster028.hosting.ovh.net/site/math/560.8.pdf" target="_blank" rel="noopener noreferrer" class="">560.8</a>
+<a href="http://einexau.cluster028.hosting.ovh.net/site/math/561.3.pdf" target="_blank" rel="noopener noreferrer" class="">561.3</a>
+<a href="http://einexau.cluster028.hosting.ovh.net/site/math/820.17.pdf" target="_blank" rel="noopener noreferrer" class="">820.17</a>
+<a href="http://einexau.cluster028.hosting.ovh.net/site/math/820.18.pdf" target="_blank" rel="noopener noreferrer" class="">820.18</a>
+sont disponibles.</p>]]></content>
+        <author>
+            <name>Guillaume Haberer</name>
+        </author>
+        <category label="Math" term="Math"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[La banque ccINP]]></title>
         <id>https://mpi-lamartin.github.io/2026/11/24/maj_ccinp</id>
@@ -286,18 +303,5 @@ est proposé.</p>]]></content>
             <name>Guillaume Haberer</name>
         </author>
         <category label="Math" term="Math"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Colloscope]]></title>
-        <id>https://mpi-lamartin.github.io/2026/09/18/_colloscope</id>
-        <link href="https://mpi-lamartin.github.io/2026/09/18/_colloscope"/>
-        <updated>2026-09-18T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Le]]></summary>
-        <content type="html"><![CDATA[<p>Le
-<a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQN9LDIMim_b7Mijx3saOkXpd02b4unBMnLUMxMFAeACGDrERnu3hKl0KxNh-nomS_1bHGSCWxsYK6U/pubhtml" target="_blank" rel="noopener noreferrer" class="">colloscope et rotations</a> a été légèrement modifié après les vacances de février, pour corriger un conflit entre les TD de physique des MPI et les cours d'informatique du jeudi après-midi.</p>]]></content>
-        <author>
-            <name>Guillaume Haberer</name>
-        </author>
-        <category label="Organisation" term="Organisation"/>
     </entry>
 </feed>
