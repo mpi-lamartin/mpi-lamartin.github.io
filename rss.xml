@@ -4,10 +4,19 @@
         <title>MPI/MPI* La Martinière Monplaisir Blog</title>
         <link>https://mpi-lamartin.github.io/</link>
         <description>MPI/MPI* La Martinière Monplaisir Blog</description>
-        <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
+        <item>
+            <title><![CDATA[Histogramme des notes aux DS]]></title>
+            <link>https://mpi-lamartin.github.io/2026/12/01/_ds_3</link>
+            <guid>https://mpi-lamartin.github.io/2026/12/01/_ds_3</guid>
+            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[L'histogramme des notes de math est visible ici]]></description>
+            <content:encoded><![CDATA[<p>L'histogramme des notes de math est visible <a class="" href="https://mpi-lamartin.github.io/2026/12/01/docs/math/doc4">ici</a></p>]]></content:encoded>
+            <category>Math</category>
+        </item>
         <item>
             <title><![CDATA[Exercices à rédiger]]></title>
             <link>https://mpi-lamartin.github.io/2026/11/30/exercices_corriges</link>
@@ -232,17 +241,6 @@ est proposé.</p>]]></content:encoded>
 <a href="http://einexau.cluster028.hosting.ovh.net/site/math/620.11.pdf" target="_blank" rel="noopener noreferrer" class="">620.11</a>
 <a href="http://einexau.cluster028.hosting.ovh.net/site/math/620.12.pdf" target="_blank" rel="noopener noreferrer" class="">620.12</a>
 sont disponibles.</p>]]></content:encoded>
-            <category>Math</category>
-        </item>
-        <item>
-            <title><![CDATA[Un exercice corrigé]]></title>
-            <link>https://mpi-lamartin.github.io/2026/09/21/un_exercice_corrige</link>
-            <guid>https://mpi-lamartin.github.io/2026/09/21/un_exercice_corrige</guid>
-            <pubDate>Mon, 21 Sep 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Un corrigé de l’exercice]]></description>
-            <content:encoded><![CDATA[<p>Un corrigé de l’exercice
-<a href="http://einexau.cluster028.hosting.ovh.net/site/math/220.23.pdf" target="_blank" rel="noopener noreferrer" class="">220.23</a>
-est proposé.</p>]]></content:encoded>
             <category>Math</category>
         </item>
     </channel>
