@@ -40,6 +40,7 @@ Les liens seront actifs au fur et à mesure de l'avancée du cours.
 | ----------- | ----------- | ----------- |
 |Espaces préhilbertiens|[310](./310.pdf)|[310](./310e.pdf)|
 |Endomorphismes remarquables|[320](./320.pdf)|[320](./320e.pdf)|
+|Description géométrique des isométries|[330](./330.pdf)|[330](./330e.pdf)|
 
 ### 4. Topologie des evn
 Des espaces vectoriels normés
