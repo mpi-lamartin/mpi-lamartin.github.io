@@ -12,7 +12,7 @@ sidebar_label: Emploi du temps
 
 - L'[emploi du temps](https://docs.google.com/spreadsheets/d/e/2PACX-1vS-ppiF3kKnXmENWQLQpDe3BKJFvrjyzfgG0-VDzipfNWGo-Ozry_O8EccssJpZF0K_M_gIGjyNK9ax/pub?output=pdf)
 
-- L’emploi du temps pour la semaine du [14 décembre](./20261214_edt)
+- L’emploi du temps pour la semaine du [14 décembre](../orga/20261214_edt.pdf)
 
 - Le [planning des devoirs](https://docs.google.com/spreadsheets/d/e/2PACX-1vQJ6xwT9lbISlws_xwT9BhFymGvPNsZjoiYCDWmPtXrQLozKtQCMwuxXtFbl4MTRzOvWsQHZBYYWPLf/pub?output=pdf)
 
