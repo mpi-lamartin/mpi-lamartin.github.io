@@ -4,10 +4,19 @@
         <title>MPI/MPI* La Martinière Monplaisir Blog</title>
         <link>https://mpi-lamartin.github.io/</link>
         <description>MPI/MPI* La Martinière Monplaisir Blog</description>
-        <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
+        <item>
+            <title><![CDATA[Emploi du temps - semaine du 14 décembre]]></title>
+            <link>https://mpi-lamartin.github.io/2026/12/09/emploi_du_temps_14_decembre</link>
+            <guid>https://mpi-lamartin.github.io/2026/12/09/emploi_du_temps_14_decembre</guid>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[L'emploi du temps de la semaine prochaine est ici]]></description>
+            <content:encoded><![CDATA[<p>L'emploi du temps de la semaine prochaine est <a href="https://mpi-lamartin.github.io/assets/files/20261214_edt-8f1ea6133421bab12cdeb5d295c2f2b2.pdf" target="_blank" class="">ici</a></p>]]></content:encoded>
+            <category>Organisation</category>
+        </item>
         <item>
             <title><![CDATA[Exercices à rédiger]]></title>
             <link>https://mpi-lamartin.github.io/2026/12/08/exercices_corriges</link>
@@ -230,17 +239,6 @@ sont disponibles.</p>]]></content:encoded>
 <a href="http://einexau.cluster028.hosting.ovh.net/site/math/540.25.pdf" target="_blank" rel="noopener noreferrer" class="">540.25</a>
 <a href="http://einexau.cluster028.hosting.ovh.net/site/math/540.26.pdf" target="_blank" rel="noopener noreferrer" class="">540.26</a>
 sont disponibles.</p>]]></content:encoded>
-            <category>Math</category>
-        </item>
-        <item>
-            <title><![CDATA[Un exercice corrigé]]></title>
-            <link>https://mpi-lamartin.github.io/2026/09/25/un_exercice_corrige</link>
-            <guid>https://mpi-lamartin.github.io/2026/09/25/un_exercice_corrige</guid>
-            <pubDate>Fri, 25 Sep 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Un corrigé de l’exercice]]></description>
-            <content:encoded><![CDATA[<p>Un corrigé de l’exercice
-<a href="http://einexau.cluster028.hosting.ovh.net/site/math/540.5.pdf" target="_blank" rel="noopener noreferrer" class="">540.5</a>
-est proposé.</p>]]></content:encoded>
             <category>Math</category>
         </item>
     </channel>
