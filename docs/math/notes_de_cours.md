@@ -118,3 +118,8 @@ sidebar_label: Mathématiques
 |[820.23](http://einexau.cluster028.hosting.ovh.net/site/math/820.23.pdf)|||
 |[820.24](http://einexau.cluster028.hosting.ovh.net/site/math/820.24.pdf)|||
 |[830.25](http://einexau.cluster028.hosting.ovh.net/site/math/830.25.pdf)||[831.25](http://einexau.cluster028.hosting.ovh.net/site/math/831.25.pdf)|
+|[810.06](http://einexau.cluster028.hosting.ovh.net/site/math/810.06.pdf)|||
+|[810.07](http://einexau.cluster028.hosting.ovh.net/site/math/810.07.pdf)|||
+|[831.26](http://einexau.cluster028.hosting.ovh.net/site/math/831.26.pdf)|||
+|[840.10](http://einexau.cluster028.hosting.ovh.net/site/math/840.10.pdf)|||
+|[840.11](http://einexau.cluster028.hosting.ovh.net/site/math/840.11.pdf)||[840.12](http://einexau.cluster028.hosting.ovh.net/site/math/840.12.pdf)|
