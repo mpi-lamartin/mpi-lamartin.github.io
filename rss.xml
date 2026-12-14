@@ -4,10 +4,26 @@
         <title>MPI/MPI* La Martinière Monplaisir Blog</title>
         <link>https://mpi-lamartin.github.io/</link>
         <description>MPI/MPI* La Martinière Monplaisir Blog</description>
-        <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
+        <item>
+            <title><![CDATA[Exercices à rédiger]]></title>
+            <link>https://mpi-lamartin.github.io/2026/12/14/exercices_corriges</link>
+            <guid>https://mpi-lamartin.github.io/2026/12/14/exercices_corriges</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Les corrigés des exercices]]></description>
+            <content:encoded><![CDATA[<p>Les corrigés des exercices
+<a href="http://einexau.cluster028.hosting.ovh.net/site/math/810.06.pdf" target="_blank" rel="noopener noreferrer" class="">810.06</a>
+<a href="http://einexau.cluster028.hosting.ovh.net/site/math/810.07.pdf" target="_blank" rel="noopener noreferrer" class="">810.07</a>
+<a href="http://einexau.cluster028.hosting.ovh.net/site/math/831.26.pdf" target="_blank" rel="noopener noreferrer" class="">831.26</a>
+<a href="http://einexau.cluster028.hosting.ovh.net/site/math/840.10.pdf" target="_blank" rel="noopener noreferrer" class="">840.10</a>
+<a href="http://einexau.cluster028.hosting.ovh.net/site/math/840.11.pdf" target="_blank" rel="noopener noreferrer" class="">840.11</a>
+<a href="http://einexau.cluster028.hosting.ovh.net/site/math/840.12.pdf" target="_blank" rel="noopener noreferrer" class="">840.12</a>
+sont disponibles.</p>]]></content:encoded>
+            <category>Math</category>
+        </item>
         <item>
             <title><![CDATA[Emploi du temps - semaine du 14 décembre]]></title>
             <link>https://mpi-lamartin.github.io/2026/12/09/emploi_du_temps_14_decembre</link>
@@ -225,20 +241,6 @@ sont disponibles.</p>]]></content:encoded>
             <pubDate>Tue, 29 Sep 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[L'histogramme des notes de math est visible ici]]></description>
             <content:encoded><![CDATA[<p>L'histogramme des notes de math est visible <a class="" href="https://mpi-lamartin.github.io/2026/09/29/docs/math/doc4">ici</a></p>]]></content:encoded>
-            <category>Math</category>
-        </item>
-        <item>
-            <title><![CDATA[Exercices à rédiger]]></title>
-            <link>https://mpi-lamartin.github.io/2026/09/28/exercices_corriges</link>
-            <guid>https://mpi-lamartin.github.io/2026/09/28/exercices_corriges</guid>
-            <pubDate>Mon, 28 Sep 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Les corrigés des exercices]]></description>
-            <content:encoded><![CDATA[<p>Les corrigés des exercices
-<a href="http://einexau.cluster028.hosting.ovh.net/site/math/530.16.pdf" target="_blank" rel="noopener noreferrer" class="">530.16</a>
-<a href="http://einexau.cluster028.hosting.ovh.net/site/math/530.17.pdf" target="_blank" rel="noopener noreferrer" class="">530.17</a>
-<a href="http://einexau.cluster028.hosting.ovh.net/site/math/540.25.pdf" target="_blank" rel="noopener noreferrer" class="">540.25</a>
-<a href="http://einexau.cluster028.hosting.ovh.net/site/math/540.26.pdf" target="_blank" rel="noopener noreferrer" class="">540.26</a>
-sont disponibles.</p>]]></content:encoded>
             <category>Math</category>
         </item>
     </channel>

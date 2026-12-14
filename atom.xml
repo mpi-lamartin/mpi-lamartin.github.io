@@ -2,11 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mpi-lamartin.github.io/</id>
     <title>MPI/MPI* La Martinière Monplaisir Blog</title>
-    <updated>2026-12-09T00:00:00.000Z</updated>
+    <updated>2026-12-14T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://mpi-lamartin.github.io/"/>
     <subtitle>MPI/MPI* La Martinière Monplaisir Blog</subtitle>
     <icon>https://mpi-lamartin.github.io/img/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Exercices à rédiger]]></title>
+        <id>https://mpi-lamartin.github.io/2026/12/14/exercices_corriges</id>
+        <link href="https://mpi-lamartin.github.io/2026/12/14/exercices_corriges"/>
+        <updated>2026-12-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Les corrigés des exercices]]></summary>
+        <content type="html"><![CDATA[<p>Les corrigés des exercices
+<a href="http://einexau.cluster028.hosting.ovh.net/site/math/810.06.pdf" target="_blank" rel="noopener noreferrer" class="">810.06</a>
+<a href="http://einexau.cluster028.hosting.ovh.net/site/math/810.07.pdf" target="_blank" rel="noopener noreferrer" class="">810.07</a>
+<a href="http://einexau.cluster028.hosting.ovh.net/site/math/831.26.pdf" target="_blank" rel="noopener noreferrer" class="">831.26</a>
+<a href="http://einexau.cluster028.hosting.ovh.net/site/math/840.10.pdf" target="_blank" rel="noopener noreferrer" class="">840.10</a>
+<a href="http://einexau.cluster028.hosting.ovh.net/site/math/840.11.pdf" target="_blank" rel="noopener noreferrer" class="">840.11</a>
+<a href="http://einexau.cluster028.hosting.ovh.net/site/math/840.12.pdf" target="_blank" rel="noopener noreferrer" class="">840.12</a>
+sont disponibles.</p>]]></content>
+        <author>
+            <name>Guillaume Haberer</name>
+        </author>
+        <category label="Math" term="Math"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Emploi du temps - semaine du 14 décembre]]></title>
         <id>https://mpi-lamartin.github.io/2026/12/09/emploi_du_temps_14_decembre</id>
@@ -278,23 +297,6 @@ sont disponibles.</p>]]></content>
         <updated>2026-09-29T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[L'histogramme des notes de math est visible ici]]></summary>
         <content type="html"><![CDATA[<p>L'histogramme des notes de math est visible <a class="" href="https://mpi-lamartin.github.io/2026/09/29/docs/math/doc4">ici</a></p>]]></content>
-        <author>
-            <name>Guillaume Haberer</name>
-        </author>
-        <category label="Math" term="Math"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Exercices à rédiger]]></title>
-        <id>https://mpi-lamartin.github.io/2026/09/28/exercices_corriges</id>
-        <link href="https://mpi-lamartin.github.io/2026/09/28/exercices_corriges"/>
-        <updated>2026-09-28T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Les corrigés des exercices]]></summary>
-        <content type="html"><![CDATA[<p>Les corrigés des exercices
-<a href="http://einexau.cluster028.hosting.ovh.net/site/math/530.16.pdf" target="_blank" rel="noopener noreferrer" class="">530.16</a>
-<a href="http://einexau.cluster028.hosting.ovh.net/site/math/530.17.pdf" target="_blank" rel="noopener noreferrer" class="">530.17</a>
-<a href="http://einexau.cluster028.hosting.ovh.net/site/math/540.25.pdf" target="_blank" rel="noopener noreferrer" class="">540.25</a>
-<a href="http://einexau.cluster028.hosting.ovh.net/site/math/540.26.pdf" target="_blank" rel="noopener noreferrer" class="">540.26</a>
-sont disponibles.</p>]]></content>
         <author>
             <name>Guillaume Haberer</name>
         </author>
