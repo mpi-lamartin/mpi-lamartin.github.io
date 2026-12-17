@@ -61,6 +61,7 @@ sidebar_label: Mathématiques
 |[20261211](http://einexau.cluster028.hosting.ovh.net/site/math/20261211.pdf)|||
 |[20261214](http://einexau.cluster028.hosting.ovh.net/site/math/20261214.pdf)|||
 |[20261215](http://einexau.cluster028.hosting.ovh.net/site/math/20261215.pdf)|||
+|[20261217](http://einexau.cluster028.hosting.ovh.net/site/math/20261217.pdf)|||
 
 
 
